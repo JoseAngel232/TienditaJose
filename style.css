@@ -23,3 +23,46 @@ nav a {
 nav a:hover {
     text-decoration: underline;
 }
+table {
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+th {
+    background-color: #2e6f40;
+    color: #ffffff;
+}
+
+section {
+    max-width: 600px;
+    margin: 0 auto 25px;
+    background-color: #ffffff;
+    padding: 15px 20px;
+    border-radius: 8px;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+}
+
+input,
+textarea {
+    width: 100%;
+    max-width: 350px;
+    padding: 6px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #2e6f40;
+    color: #ffffff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #24582f;
+}
